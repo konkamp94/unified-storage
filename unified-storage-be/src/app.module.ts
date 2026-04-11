@@ -5,6 +5,7 @@ import { AuthenticationModule } from './authentication/authentication.module';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { UsersModule } from './users/users.module';
 import { User } from './users/entities/users.entity';
+import { IntegrationsModule } from './integrations/integrations.module';
 
 @Module({
   imports: [
@@ -20,7 +21,8 @@ import { User } from './users/entities/users.entity';
       logging: true,
     }),
     AuthenticationModule,
-    UsersModule],
+    UsersModule,
+    IntegrationsModule],
   controllers: [AppController],
   providers: [AppService],
 })
